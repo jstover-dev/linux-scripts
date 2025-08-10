@@ -1,0 +1,6 @@
+*.pyc
+*.swp
+localsettings.py
+._*
+.DS_Store
+.idea/
